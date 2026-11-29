@@ -33,6 +33,7 @@
 | [Postman](https://postman.com) | API testing & development |
 | [TablePlus](https://tableplus.com) | Modern database GUI |
 | [Insomnia](https://insomnia.rest) | REST & GraphQL client |
+| [BestJSON](https://bestjson.com/) | Format, validate and compare JSON locally in the browser without an account |
 | [Fig](https://fig.io) | Terminal autocomplete |
 | [Warp](https://warp.dev) | AI-powered terminal |
 | [DevDocs](https://devdocs.io) | All documentation in one place |
